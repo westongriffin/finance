@@ -1,6 +1,6 @@
 {
-  "name": "Meridian Ledger",
-  "short_name": "Ledger",
+  "name": "Medici",
+  "short_name": "Medici",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#F6F8FC",
